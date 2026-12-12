@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NTierArchitecture.Application/NTierArchitecture.Application.csproj" Id="f6e00112-f790-4aac-942a-a916ccd1076d" />
+  <Project Path="NTierArchitecture.Infrastructure/NTierArchitecture.Infrastructure.csproj" Id="01f9bcbe-459f-45ad-be3a-3130cc03c53f" />
+  <Project Path="NTierArchitecture.Models/NTierArchitecture.Models.csproj" Id="0202e923-de39-4956-be1f-0bdb09dcb65f" />
+  <Project Path="NTierArchitecture/NTierArchitecture.WebAPI.csproj" />
+</Solution>
